@@ -97,7 +97,6 @@ describe('Conjugation', () => {
 
   it('should display the full conjugation of a given verb that is provided in context', () => {
     // arrange
-    vi.stubGlobal('fetch', mockFetchNoFavourite);
 
     // act
     conjugationRenderer(conjugationContext, 0);
