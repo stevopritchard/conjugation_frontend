@@ -6,7 +6,7 @@ import Col from 'react-bootstrap/Col';
 import Button from 'react-bootstrap/Button';
 import './Question.css';
 
-const PRONOUNS: Record<string, string> = {
+export const PRONOUNS: Record<string, string> = {
   form_1s: 'Yo',
   form_2s: 'Tú',
   form_3s: 'Él/Ella/Ud.',
@@ -63,7 +63,7 @@ const Question = ({
   return (
     <Card>
       <Card.Title>Question {questionNumber}</Card.Title>
-      <p>Your score is {score}</p>
+      <p aria-label="quiz score">Your score is {score}</p>
       <p>{correctPronoun + ' [' + conjugation.infinitive + ']'}</p>
       <Form.Group>
         <Row>
@@ -75,7 +75,6 @@ const Question = ({
             lg={{ span: 4, offset: 2 }}
           >
             <Form.Check
-              // ref={radio}
               type="radio"
               name="multipleChoice"
               id={forms[0]}
